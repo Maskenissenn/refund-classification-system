@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env/
+
+# Dataset
+data/
+
+# MacOS
+.DS_Store
+
+# IDE
+.idea/
+
+# Results
+results/*.json
