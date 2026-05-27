@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+
+training/
+data/
+logs/
+results/
+
+.git/
+.gitignore
+
+architecture/
+sample_images/

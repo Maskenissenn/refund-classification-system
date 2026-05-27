@@ -1,0 +1,12 @@
+2026-05-19 14:40:10,322 - INFO - Prediction made | File: sample.png | Class: Ankle boot | Confidence: 0.9977
+2026-05-19 14:41:37,863 - INFO - Prediction made | File: sample2.png | Class: Pullover | Confidence: 0.999
+2026-05-19 14:45:38,760 - INFO - Prediction made | File: sample.png | Class: Ankle boot | Confidence: 0.9977
+2026-05-19 14:46:41,203 - INFO - Prediction made | File: sample2.png | Class: Pullover | Confidence: 0.999
+2026-05-19 14:58:03,180 - INFO - Batch processed | File: sample.png | Prediction: Ankle boot | Confidence: 0.9977
+2026-05-19 14:58:03,181 - INFO - Batch processed | File: sample2.png | Prediction: Pullover | Confidence: 0.999
+2026-05-19 15:04:31,885 - INFO - Batch processed | File: sample.png | Prediction: Ankle boot | Confidence: 0.9977
+2026-05-19 15:04:31,886 - INFO - Batch processed | File: sample2.png | Prediction: Pullover | Confidence: 0.999
+2026-05-19 15:05:19,435 - INFO - Batch processed | File: sample.png | Prediction: Ankle boot | Confidence: 0.9977
+2026-05-19 15:05:19,436 - INFO - Batch processed | File: sample2.png | Prediction: Pullover | Confidence: 0.999
+2026-05-19 15:09:59,778 - INFO - Batch processed | File: sample.png | Prediction: Ankle boot | Confidence: 0.9977
+2026-05-19 15:09:59,779 - INFO - Batch processed | File: sample2.png | Prediction: Pullover | Confidence: 0.999

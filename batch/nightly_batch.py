@@ -3,11 +3,17 @@ from PIL import Image
 import json
 
 from app.model_loader import predict_image
-
+from app.logger_config import logger
 
 # Paths
-INPUT_DIR = Path("../incoming_images")
-OUTPUT_FILE = Path("../results/predictions.json")
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+INPUT_DIR = BASE_DIR / "incoming_images"
+RESULTS_DIR = BASE_DIR / "results"
+
+RESULTS_DIR.mkdir(exist_ok=True)
+
+OUTPUT_FILE = RESULTS_DIR / "predictions.json"
 
 
 results = []
@@ -28,10 +34,16 @@ for image_path in INPUT_DIR.glob("*"):
 
         results.append(result)
 
-        print(f"Processed: {image_path.name}")
+        logger.info(
+            f"Batch processed | File: {image_path.name} | "
+            f"Prediction: {prediction['prediction']} | "
+            f"Confidence: {prediction['confidence']}"
+        )
 
     except Exception as e:
-        print(f"Error processing {image_path.name}: {e}")
+        logger.error(
+            f"Error processing {image_path.name}: {e}"
+        )
 
 
 # Save results

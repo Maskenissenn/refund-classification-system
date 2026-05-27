@@ -1,5 +1,10 @@
 import torch
 import torch.nn as nn
+import os
+
+MODEL_PATH = os.path.join(os.path.dirname(__file__), "..", "model", "fashion_model.pth")
+MODEL_PATH = os.path.abspath(MODEL_PATH)
+
 
 from torchvision import transforms
 from PIL import Image
@@ -41,7 +46,7 @@ class SimpleCNN(nn.Module):
 model = SimpleCNN().to(device)
 
 model.load_state_dict(
-    torch.load("/Users/daniyarbissekenov/Documents/University_projects/From Model to Production/model/fashion_model.pth", map_location=device)
+    torch.load(MODEL_PATH, map_location=device)
 )
 
 model.eval()
