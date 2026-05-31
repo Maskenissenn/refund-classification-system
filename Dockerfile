@@ -1,8 +1,3 @@
-FROM ubuntu:latest
-LABEL authors="daniyarbissekenov"
-
-ENTRYPOINT ["top", "-b"]
-
 FROM python:3.10-slim
 
 WORKDIR /app
